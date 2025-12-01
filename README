@@ -1,3 +1,12 @@
+RISC-V Datacenter Virtualization System
+=======================================
+
+This project provides an initial implementation of a virtualization software
+stack for RISC-V based datacenter systems. It includes the kernel-level 
+components required to support fundamental virtualization features 
+on RISC-V servers, targeting cloud and datacenter environments.
+
+
 Linux kernel
 ============
 
@@ -16,3 +25,4 @@ several of them using the reStructuredText markup notation.
 Please read the Documentation/process/changes.rst file, as it contains the
 requirements for building and running the kernel, and information about
 the problems which may result by upgrading your kernel.
+
